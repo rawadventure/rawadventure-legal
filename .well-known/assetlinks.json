@@ -5,7 +5,8 @@
       "namespace": "android_app",
       "package_name": "world.rawadventure.app",
       "sha256_cert_fingerprints": [
-        "CF:B0:E4:7E:9B:9E:5C:A1:1F:5C:03:4F:67:9D:C7:62:41:61:F5:2C:EE:C7:1F:7C:AD:21:5D:3E:F1:84:C1:1D"
+        "CF:B0:E4:7E:9B:9E:5C:A1:1F:5C:03:4F:67:9D:C7:62:41:61:F5:2C:EE:C7:1F:7C:AD:21:5D:3E:F1:84:C1:1D",
+        "EA:24:BC:5C:59:CB:CA:19:A2:4A:AE:AC:17:9B:EB:27:C3:9C:97:59:F2:8B:2C:72:C5:AA:65:EC:50:79:CF:E3"
       ]
     }
   }
