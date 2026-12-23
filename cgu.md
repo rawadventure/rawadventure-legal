@@ -1,6 +1,6 @@
 ---
 title: Conditions Générales d'Utilisation et de Vente
-subtitle: Version V1.0 — En vigueur au 3 juin 2026
+subtitle: Version V1.1 — En vigueur au 23 décembre 2026
 permalink: /cgu/
 ---
 
@@ -62,7 +62,7 @@ L'Éditeur se réserve le droit de suspendre ou supprimer tout compte dont le ti
 
 ### 5.1 Inscription
 
-L'inscription s'effectue via le formulaire de l'Application en fournissant un email valide et un mot de passe d'au moins 6 caractères. Un email de confirmation est envoyé à l'adresse renseignée.
+L'inscription s'effectue via le formulaire de l'Application en fournissant un email valide et un mot de passe d'au moins 6 caractères. Un code de confirmation est envoyé à l'adresse renseignée.
 
 L'Utilisateur est seul responsable de l'exactitude des informations fournies et de la confidentialité de ses identifiants. Toute utilisation du compte est présumée faite par l'Utilisateur lui-même.
 
@@ -272,4 +272,4 @@ Les présentes Conditions constituent l'intégralité de l'accord entre l'Utilis
 
 ---
 
-*Dernière mise à jour : 3 juin 2026.*
+*Dernière mise à jour : 23 décembre 2026. Version V1.1 — précision : confirmation de l'adresse par code à l'inscription. Version V1.0 : 3 juin 2026.*

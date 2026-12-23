@@ -1,6 +1,6 @@
 ---
 title: Politique de confidentialité
-subtitle: Version V1.0 — En vigueur au 3 juin 2026
+subtitle: Version V1.1 — En vigueur au 23 décembre 2026
 permalink: /politique-confidentialite/
 ---
 
@@ -25,6 +25,7 @@ Nous collectons strictement les données nécessaires au fonctionnement de l'App
 ### 2.1 Données d'inscription
 - **Email** (obligatoire) — identifie le compte, sert aux communications transactionnelles
 - **Mot de passe** — chiffré (hash bcrypt) par notre prestataire Supabase, nous n'y avons pas accès en clair
+- **Code de confirmation** — envoyé par email à l'inscription pour vérifier l'adresse, valable quelques minutes
 
 ### 2.2 Données d'onboarding
 Réponses aux questionnaires d'évaluation initiale, notamment :
@@ -51,6 +52,7 @@ Ces données déterminent ton **profil dynamique** (P0 à P8) et calibrent ton p
 - Système d'exploitation et version
 - Version de l'Application
 - Adresse IP (lors des appels API Supabase) — utilisée uniquement pour la sécurité, non stockée à des fins analytiques
+- **Journaux de plantage et de performance** — en cas d'erreur technique, l'Application transmet à notre prestataire Sentry le type d'appareil, la version du système et de l'Application, l'identifiant technique de ton compte et la trace de l'erreur. Jamais tes réponses aux questionnaires ni le détail de tes journées. Ces journaux servent uniquement à corriger les défauts de l'Application et sont conservés 90 jours.
 
 ### 2.5 Données de paiement
 **Nous ne stockons aucune donnée bancaire.** Le paiement est traité par notre prestataire Stripe Inc. Voir leur politique : [stripe.com/privacy](https://stripe.com/privacy).
@@ -102,6 +104,9 @@ Nous faisons appel à des sous-traitants pour assurer le fonctionnement de l'App
 | **Apple Inc.** | Distribution App Store, notifications APNs | US | DPA via accord développeur |
 | **Google LLC** | Distribution Play Store, notifications FCM | US | DPA via accord développeur |
 | **Proton Mail AG** | Emails support | Suisse | Conforme RGPD, chiffrement bout-en-bout |
+| **Functional Software, Inc. (Sentry)** | Journaux de plantage et de performance | UE (région de stockage européenne) | DPA, clauses contractuelles types UE |
+| **Resend, Inc.** | Envoi des emails de confirmation d'adresse | US | DPA, clauses contractuelles types UE |
+| **Vercel Inc.** | Hébergement de la version web de l'Application | US et UE | DPA, clauses contractuelles types UE |
 
 Tous nos sous-traitants présentent un niveau de protection adéquat. Les transferts hors UE sont encadrés par les clauses contractuelles types adoptées par la Commission européenne.
 
@@ -259,4 +264,6 @@ Pour toute question, demande d'exercice de droits, ou réclamation relative à t
 
 ---
 
-*Dernière mise à jour : 3 juin 2026. Version : V1.0.*
+*Dernière mise à jour : 23 décembre 2026. Version : V1.1 — ajout des journaux de plantage (Sentry), de l'envoi des emails de confirmation (Resend) et de l'hébergement de la version web (Vercel) ; mention du code de confirmation d'adresse à l'inscription.*
+
+*Version V1.0 : 3 juin 2026.*
