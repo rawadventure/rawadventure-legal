@@ -33,7 +33,7 @@ permalink: /checkout-success/
 
 ### Reçu
 
-Tu recevras un email de confirmation et un reçu Stripe à l'adresse fournie lors du paiement. Si tu ne le vois pas, vérifie tes spams ou contacte [support@rawadventure.world](mailto:support@rawadventure.world).
+Tu recevras un email de confirmation et un reçu Stripe à l'adresse fournie lors du paiement. Si tu ne le vois pas, vérifie tes spams ou contacte [support.app@rawadventure.world](mailto:support.app@rawadventure.world).
 
 ### Gérer ton abonnement
 

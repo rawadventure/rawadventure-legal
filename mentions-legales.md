@@ -20,7 +20,7 @@ L'Application **Raw Adventure** (mobile iOS et Android) et le site rawadventure.
 - **Siège social** : Unit 1603, 16/F The L. Plaza, 367-375 Queen's Road Central, Sheung Wan, Hong Kong
 - **Capital social** : 100 HKD (100 ordinary shares × 1 HKD, fully paid)
 - **Nature d'activité déclarée** : Education (code 085)
-- **Email** : [support@rawadventure.world](mailto:support@rawadventure.world)
+- **Email** : [support.app@rawadventure.world](mailto:support.app@rawadventure.world)
 - **Numéro de TVA intracommunautaire** : non applicable (société hors Union européenne)
 
 **Directeur de la publication** : Stéphane Tossens — [stephane@rawadventure.world](mailto:stephane@rawadventure.world)
@@ -101,7 +101,7 @@ L'Éditeur traite les données personnelles des Utilisateurs conformément au R�
 
 L'Utilisateur dispose des droits d'accès, de rectification, d'effacement, de limitation, de portabilité et d'opposition. Les modalités d'exercice sont détaillées dans la [Politique de confidentialité](/politique-confidentialite/).
 
-Pour toute demande relative à tes données : [support@rawadventure.world](mailto:support@rawadventure.world).
+Pour toute demande relative à tes données : [support.app@rawadventure.world](mailto:support.app@rawadventure.world).
 
 ---
 
@@ -137,7 +137,7 @@ Pour les litiges B2B, compétence est attribuée aux tribunaux de Hong Kong, lie
 
 Pour toute question concernant l'Éditeur, l'Application ou le Site :
 
-- **Email** : [support@rawadventure.world](mailto:support@rawadventure.world)
+- **Email** : [support.app@rawadventure.world](mailto:support.app@rawadventure.world)
 - **Adresse postale** : Raw Adventure Limited — Unit 1603, 16/F The L. Plaza, 367-375 Queen's Road Central, Sheung Wan, Hong Kong
 
 ---

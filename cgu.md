@@ -24,7 +24,7 @@ L'Application Raw Adventure est éditée par :
 - **Capital social** : 100 HKD (100 ordinary shares × 1 HKD, fully paid)
 - **Nature d'activité déclarée** : Education (code 085)
 - **Siège social** : Unit 1603, 16/F The L. Plaza, 367-375 Queen's Road Central, Sheung Wan, Hong Kong
-- **Email de contact** : [support@rawadventure.world](mailto:support@rawadventure.world)
+- **Email de contact** : [support.app@rawadventure.world](mailto:support.app@rawadventure.world)
 - **Directeur de la publication** : Stéphane Tossens ([stephane@rawadventure.world](mailto:stephane@rawadventure.world))
 
 L'Application est hébergée sur l'infrastructure de Supabase Inc. (970 Toa Payoh North #07-04, Singapour) pour la base de données utilisateur, et sur les serveurs d'Apple Inc. et Google LLC pour la distribution mobile.
@@ -68,7 +68,7 @@ L'Utilisateur est seul responsable de l'exactitude des informations fournies et 
 
 ### 5.2 Suspension et suppression
 
-L'Utilisateur peut supprimer son compte à tout moment en contactant [support@rawadventure.world](mailto:support@rawadventure.world). La suppression est définitive et entraîne la perte de l'historique de progression.
+L'Utilisateur peut supprimer son compte à tout moment en contactant [support.app@rawadventure.world](mailto:support.app@rawadventure.world). La suppression est définitive et entraîne la perte de l'historique de progression.
 
 L'Éditeur peut suspendre ou supprimer un compte en cas de violation des Conditions, sans préavis ni indemnité.
 
@@ -232,11 +232,11 @@ Toute violation peut entraîner suspension ou suppression du compte sans préavi
 
 ## Article 13 — Service client et réclamations
 
-Pour toute question ou réclamation, l'Utilisateur contacte : [support@rawadventure.world](mailto:support@rawadventure.world).
+Pour toute question ou réclamation, l'Utilisateur contacte : [support.app@rawadventure.world](mailto:support.app@rawadventure.world).
 
 L'Éditeur s'engage à répondre dans un délai raisonnable, en principe sous 5 jours ouvrés.
 
-Tout litige fera l'objet d'une **recherche de résolution amiable préalable obligatoire**. L'Utilisateur adresse sa réclamation à [support@rawadventure.world](mailto:support@rawadventure.world). L'Éditeur s'engage à répondre dans un délai raisonnable et à proposer une solution dans les 60 jours.
+Tout litige fera l'objet d'une **recherche de résolution amiable préalable obligatoire**. L'Utilisateur adresse sa réclamation à [support.app@rawadventure.world](mailto:support.app@rawadventure.world). L'Éditeur s'engage à répondre dans un délai raisonnable et à proposer une solution dans les 60 jours.
 
 En cas d'échec de la résolution amiable, l'Utilisateur consommateur peut saisir un médiateur de la consommation agréé conformément à l'article L.612-1 du Code de la consommation. La liste des médiateurs agréés est disponible sur economie.gouv.fr.
 

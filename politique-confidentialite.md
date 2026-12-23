@@ -13,7 +13,7 @@ L'Application **Raw Adventure** est éditée par **Raw Adventure Limited**, Priv
 L'Éditeur est responsable de traitement au sens du Règlement (UE) 2016/679 du 27 avril 2016 (« RGPD »).
 
 **Contact pour toute question relative à tes données** :
-- Email : [support@rawadventure.world](mailto:support@rawadventure.world)
+- Email : [support.app@rawadventure.world](mailto:support.app@rawadventure.world)
 - Délégué à la protection des données (DPO) : non désigné — les demandes relatives aux données passent par l'adresse support ci-dessus.
 
 ---
@@ -160,7 +160,7 @@ Tu peux définir des directives sur le sort de tes données après ton décès (
 
 ### Comment exercer tes droits ?
 
-Adresse ta demande à : [support@rawadventure.world](mailto:support@rawadventure.world)
+Adresse ta demande à : [support.app@rawadventure.world](mailto:support.app@rawadventure.world)
 
 Précise dans ta demande :
 - Le droit que tu souhaites exercer
@@ -236,7 +236,7 @@ Ces transferts sont encadrés par :
 - Les certifications de conformité de nos sous-traitants (SOC 2, ISO 27001, PCI-DSS selon le cas)
 - Des Data Processing Agreements signés avec chaque sous-traitant
 
-Tu peux nous demander une copie de ces garanties à [support@rawadventure.world](mailto:support@rawadventure.world).
+Tu peux nous demander une copie de ces garanties à [support.app@rawadventure.world](mailto:support.app@rawadventure.world).
 
 ---
 
@@ -244,7 +244,7 @@ Tu peux nous demander une copie de ces garanties à [support@rawadventure.world]
 
 L'Application est strictement réservée aux personnes de **18 ans révolus**. Nous ne collectons pas sciemment de données concernant des mineurs.
 
-Si tu es parent et constates qu'un mineur a créé un compte sans ton autorisation, contacte-nous immédiatement à [support@rawadventure.world](mailto:support@rawadventure.world) pour suppression.
+Si tu es parent et constates qu'un mineur a créé un compte sans ton autorisation, contacte-nous immédiatement à [support.app@rawadventure.world](mailto:support.app@rawadventure.world) pour suppression.
 
 ---
 
@@ -260,7 +260,7 @@ Toute modification substantielle est notifiée par email et/ou notification in-a
 
 Pour toute question, demande d'exercice de droits, ou réclamation relative à tes données personnelles :
 
-[support@rawadventure.world](mailto:support@rawadventure.world)
+[support.app@rawadventure.world](mailto:support.app@rawadventure.world)
 
 ---
 

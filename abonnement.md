@@ -70,4 +70,4 @@ Ton abonnement continue de te donner accès au contenu progressif Raw Adventure 
 
 ---
 
-Des questions ? Écris à [support@rawadventure.world](mailto:support@rawadventure.world).
+Des questions ? Écris à [support.app@rawadventure.world](mailto:support.app@rawadventure.world).

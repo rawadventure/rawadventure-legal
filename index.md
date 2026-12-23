@@ -26,4 +26,4 @@ Bienvenue sur la page légale de Raw Adventure. Tu trouves ici les trois documen
 
 ---
 
-Pour toute question relative à ces documents ou à tes données personnelles : [support@rawadventure.world](mailto:support@rawadventure.world).
+Pour toute question relative à ces documents ou à tes données personnelles : [support.app@rawadventure.world](mailto:support.app@rawadventure.world).

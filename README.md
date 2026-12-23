@@ -111,6 +111,6 @@ GitHub Pages rebuild auto en 1-2 min.
 
 ## Notes
 
-- **Préviser autres records DNS OVH** : si tu ajoutes plus tard MX records Proton pour `support@rawadventure.world`, ils coexistent sans interférer avec A + CNAME GitHub.
+- **Préviser autres records DNS OVH** : si tu ajoutes plus tard MX records Proton pour `support.app@rawadventure.world`, ils coexistent sans interférer avec A + CNAME GitHub.
 - **HTTPS** : Let's Encrypt cert auto-renouvelé par GitHub.
 - **Pas de tracking, pas d'analytics** : volontaire pour conformité RGPD/cookies stricts.
